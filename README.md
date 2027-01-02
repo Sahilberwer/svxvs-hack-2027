@@ -2,7 +2,7 @@
 
 24-hour online student hackathon website. Static HTML, CSS and JavaScript; no build step.
 
-Live: https://sahilberwer.github.io/svxvs-hack-2027/
+Live: https://svxvs-hack-2027.vercel.app/
 
 ## Edit
 All settings are in `CONFIG` at the top of `script.js`. Set `ideaSubmissionUrl` when the form is ready,

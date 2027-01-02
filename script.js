@@ -1,11 +1,11 @@
 // SVXVS HACK 2027. Edit CONFIG to update links, dates and status.
 const CONFIG = {
   eventName: "SVXVS HACK 2027",
-  founderName: "Sandeep Berwer",
-  founderEmail: "sandeepberwer2@gmail.com",
-  contact: { email: "sandeepberwer2@gmail.com" },
-  githubUrl: "https://github.com/Sahilberwer",
-  linkedinUrl: "https://www.linkedin.com/in/sandeep-berwer/",
+  founderName: "SVXVS HACK TEAM",
+  founderEmail: "",
+  contact: { email: "" },
+  githubUrl: "",
+  linkedinUrl: "",
   registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfVUtXsW8ujwgOgibHzs99K_wEvJ3NCm3LVuM4T0qubHLAkUw/viewform?usp=sharing&ouid=108982690533638524265",
   discordUrl: "https://discord.gg/HbNpTRxyj",
   ideaSubmissionUrl: "https://forms.gle/YsHEdKrxbcraKfVx9",
@@ -46,7 +46,7 @@ const FAQS = [
   ["Is GitHub required?","Yes, the final submission asks for a repository."],
   ["What happens after registration?","Join Discord, submit your idea and wait for confirmation."],
   ["How will projects be judged?","On a proposed 100-point rubric, shown under Judging."],
-  ["How do I contact organizers?","Ask on Discord or email sandeepberwer2@gmail.com."],
+  ["How do I contact organizers?","Ask on our official Discord server."],
   ["When will certificates be issued?","No date or criteria are confirmed yet. Any update will be announced officially."]
 ];
 
